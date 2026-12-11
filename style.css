@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f2; /* Soft off-white background */
+    color: #222222;            /* Dark charcoal text */
+    margin: 20px;
+    line-height: 1.6;
+}
+header {
+    background-color: #2f3e2e; /* Army olive green banner */
+    color: #f2c94c;            /* Gold title text */
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+header h1 { margin: 0 0 10px 0; font-size: 32px; }
+header p { margin: 0; font-size: 16px; color: #ffffff; }
+h2 { color: #2f3e2e; font-size: 22px; margin-top: 25px; }
+a { color: #3d5a3c; text-decoration: none; font-weight: bold; }
+a:hover { text-decoration: underline; }
+img { max-width: 160px; height: auto; display: block; margin-top: 15px; border-radius: 8px; }
